@@ -1,3 +1,0 @@
-variable "prod_env" {
-  
-}

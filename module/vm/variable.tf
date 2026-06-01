@@ -1,3 +1,0 @@
-variable "mod_vm" {
-  
-}

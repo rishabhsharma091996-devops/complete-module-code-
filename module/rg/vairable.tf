@@ -1,3 +1,0 @@
-variable "modrg_var" {
-  
-}
